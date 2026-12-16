@@ -1,33 +1,46 @@
 # Web2 to Web3 Migration Guide
+
 <p align="center">
   <strong>Decentralize Everything</strong><br>
   <em>Practical blueprints for migrating popular Web2 services to Web3 alternatives.</em>
 </p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Status-Active-00D4AA?style=for-the-badge" alt="Status">
   <img src="https://img.shields.io/badge/Guides-26-6366F1?style=for-the-badge" alt="Guides">
   <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" alt="License">
 </p>
+
 ---
+
 ## About
+
 This repository provides **step-by-step migration guides** for replacing centralized Web2 services with decentralized Web3 alternatives.
+
 Each guide covers:
 - The problem with the Web2 version
 - The Web3 alternative and why it's better
 - Architecture and technical implementation
 - Trade-offs and challenges
 - Real-world examples and tools
+
 ---
+
 ## How to Use
+
 Each guide follows this structure:
+
 1. **The Web2 Problem** - What's wrong with the centralized version?
 2. **The Web3 Solution** - Which decentralized alternative?
 3. **Architecture** - How does it work technically?
 4. **Migration Steps** - Step-by-step implementation guide
 5. **Trade-offs** - What you gain and lose
 6. **Tools & Resources** - Links to documentation and tutorials
+
 ---
+
 ## Tech Stack Covered
+
 - **Smart Contracts:** Solidity, Foundry
 - **Storage:** IPFS, Filecoin, Arweave
 - **Identity:** ENS, DID, EIP-4361
@@ -35,24 +48,37 @@ Each guide follows this structure:
 - **Streaming:** Livepeer, Theta
 - **Compute:** Akash, Golem, Render
 - **Payments:** USDC, ETH, Stablecoins
+
 ---
+
 ## Contributing
+
 Contributions are welcome! If you have a migration guide to add:
+
 1. Fork the repository
 2. Create your feature branch
 3. Write your guide following the template
 4. Commit your changes
 5. Open a Pull Request
+
 ---
+
 ## Get in Touch
+
 I'm always open to discussing Web3 architecture, decentralization, or new collaborations.
+
 - **Email:** [elvatar24@Gmail.com](mailto:elvatar24@Gmail.com)
 - **Telegram:** [@Elvatar](https://t.me/Elvatar)
+
 ---
+
 ## License
+
 This project is licensed under the MIT License. Feel free to use these guides in your own projects and learning.
+
 ---
+
 <p align="center">
   <strong>Built with a passion for decentralization</strong><br>
-  <em>By [@Elvatar](https://github.com/Elvatar2)</em>
-</p>
+  <em>By <a href="https://github.com/Elvatar2">@Elvatar</a></em>
+</p>
